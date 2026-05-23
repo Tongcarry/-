@@ -1,0 +1,106 @@
+{
+  "next_id": 8,
+  "documents": [
+    {
+      "id": 1,
+      "source_key": "root-readme",
+      "title": "平台总说明",
+      "source_path": "C:\\Users\\27730\\Desktop\\j\\README.md",
+      "source_type": "markdown",
+      "metadata": {
+        "managed_by": "system_sync"
+      },
+      "content_hash": "5a29ee1a44b024cbf5bc40caebf3bf83a0f3046bf1588a5ec3110dbcd9d6d354",
+      "chunk_count": 2,
+      "created_at": "2026-04-06T19:09:31",
+      "updated_at": "2026-04-19T15:21:53"
+    },
+    {
+      "id": 2,
+      "source_key": "project-plan",
+      "title": "系统规划清单",
+      "source_path": "C:\\Users\\27730\\Desktop\\j\\temperature-forecast-system-plan.md",
+      "source_type": "markdown",
+      "metadata": {
+        "managed_by": "system_sync"
+      },
+      "content_hash": "1ef461a88968925133efe842d8ac9a23b22b632304d8b3a9bf8178bf6f6b8db5",
+      "chunk_count": 9,
+      "created_at": "2026-04-06T19:09:31",
+      "updated_at": "2026-04-19T15:21:53"
+    },
+    {
+      "id": 3,
+      "source_key": "algorithm-service-readme",
+      "title": "算法服务说明",
+      "source_path": "C:\\Users\\27730\\Desktop\\j\\algorithm-service\\README.md",
+      "source_type": "markdown",
+      "metadata": {
+        "managed_by": "system_sync"
+      },
+      "content_hash": "948962d24850176db40e349143d3587549064933f7f49f4c3deeffae9b699a09",
+      "chunk_count": 2,
+      "created_at": "2026-04-06T19:09:31",
+      "updated_at": "2026-04-19T15:21:53"
+    },
+    {
+      "id": 4,
+      "source_key": "algorithm-tech-doc",
+      "title": "AMSTF 技术文档",
+      "source_path": "C:\\Users\\27730\\Desktop\\j\\tianqihuizong\\AMSTF_技术文档.md",
+      "source_type": "markdown",
+      "metadata": {
+        "managed_by": "system_sync"
+      },
+      "content_hash": "928447e43cd972a27d8b91134cfcfcdeab42f4cde386db011999d56ba1669893",
+      "chunk_count": 10,
+      "created_at": "2026-04-06T19:09:31",
+      "updated_at": "2026-04-19T15:21:53"
+    },
+    {
+      "id": 5,
+      "source_key": "algorithm-paper-summary",
+      "title": "MSTF-Informer 论文摘要",
+      "source_path": "C:\\Users\\27730\\Desktop\\j\\tianqihuizong\\MSTF-Informer_多元长期时序预测_SCI论文.md",
+      "source_type": "markdown",
+      "metadata": {
+        "managed_by": "system_sync"
+      },
+      "content_hash": "b112c93610ba82849fb1daaf640c5896edbc32f02a2da87972db0daaa526f65c",
+      "chunk_count": 7,
+      "created_at": "2026-04-06T19:09:31",
+      "updated_at": "2026-04-19T15:21:53"
+    },
+    {
+      "id": 6,
+      "source_key": "city-summary",
+      "title": "22 城市模型性能汇总",
+      "source_path": "C:\\Users\\27730\\Desktop\\j\\tianqihuizong\\results\\all_cities_summary.csv",
+      "source_type": "csv",
+      "metadata": {
+        "managed_by": "system_sync"
+      },
+      "content_hash": "4d795ddf3a4def5d3b01cde2b66a546859dee43f3ddf0d7211a496cea09eea7b",
+      "chunk_count": 3,
+      "created_at": "2026-04-06T19:09:31",
+      "updated_at": "2026-04-19T15:21:53"
+    },
+    {
+      "id": 7,
+      "source_key": "upload:1775473853:bd2da8d7",
+      "title": "算法服务 LangChain 测试文档",
+      "source_path": "C:\\Users\\27730\\Desktop\\j\\algorithm-service\\assistant-data\\uploads\\1775473853-README.md",
+      "source_type": "upload",
+      "metadata": {
+        "uploaded_by": "admin",
+        "uploaded_user_id": "1",
+        "original_name": "README.md"
+      },
+      "content_hash": "b35e5f92825fbec4b354cb331b8b88db49974fadf5c13f16eb5a325e9c739990",
+      "chunk_count": 1,
+      "created_at": "2026-04-06T19:10:53",
+      "updated_at": "2026-04-06T19:10:53"
+    }
+  ],
+  "indexed_at": "2026-04-19T15:21:57"
+}
