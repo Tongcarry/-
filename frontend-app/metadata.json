@@ -1,0 +1,5 @@
+{
+  "name": "西北气候预测业务平台",
+  "description": "基于 MSTF-Informer 的西北地区气候预测、任务编排、城市气象监测与智能研判业务系统。",
+  "requestFramePermissions": []
+}
